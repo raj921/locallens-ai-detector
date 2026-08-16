@@ -16,7 +16,7 @@ Local, offline AI-image detection for Chrome. No server, uploads, API, telemetry
 
 ## Install the release
 
-1. Download `locallens-chrome-v1.0.0.zip` from this project's `release/` directory.
+1. Download `locallens-chrome-v1.0.0.zip` from the [latest GitHub release](https://github.com/raj921/locallens-ai-detector/releases/latest).
 2. Extract the archive.
 3. Open `chrome://extensions` in Chrome 121 or newer.
 4. Enable **Developer mode**.
