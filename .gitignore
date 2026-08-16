@@ -1,0 +1,16 @@
+node_modules/
+dist/
+release/
+output/
+graphify-out/
+.claude/
+AGENTS.md
+CLAUDE.md
+.playwright-cli/
+.model/
+.venv/
+.venv-model/
+*.log
+*.pyc
+__pycache__/
+.DS_Store

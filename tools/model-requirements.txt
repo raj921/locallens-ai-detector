@@ -1,0 +1,9 @@
+huggingface-hub==1.27.0
+numpy==2.5.2
+onnx==1.22.0
+onnxruntime==1.28.0
+pillow==12.3.0
+safetensors==0.8.0
+torch==2.13.0
+torchvision==0.28.0
+transformers==5.15.0

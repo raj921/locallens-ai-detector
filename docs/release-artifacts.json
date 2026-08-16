@@ -1,0 +1,11 @@
+{
+  "extension": {
+    "file": "locallens-chrome-v1.0.0.zip",
+    "bytes": 360783300,
+    "sha256": "962d91df5eb60f79bd75ecd52c604c903aac1e43b53e0f4fe6defdb823f5d0fb"
+  },
+  "model_sha256": "55302d8d014639b98592409b383e3100eae6a22b51275dcbbe0a731299f1b982",
+  "e2e_report_sha256": "b51338e26bd12a898332bbd8c8bc8608b0a16bf7c5ca54adf0b6101191fa7be6",
+  "showcase_mp4_sha256": "13c04ec11fd79b13bf0077b03c5544ccdfbdf1ca93db7f2b27be675f4447517e",
+  "popup_mp4_sha256": "7556d2f9341def265441ba398761abb9384a046576e2fe5402a29b146751746e"
+}
